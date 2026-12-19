@@ -1,0 +1,238 @@
+{
+ "source": {
+  "odds_archive": "gw17_raw.json.gz",
+  "archived_gw": 17,
+  "built_at": "2026-12-19T12:45:28Z"
+ },
+ "teams": [
+  {
+   "id": 1,
+   "short_name": "ARS",
+   "fixture_factor": 1.2206,
+   "p_win": 0.6487,
+   "opponent": "CRY",
+   "home": false
+  },
+  {
+   "id": 2,
+   "short_name": "AVL",
+   "fixture_factor": 1.025,
+   "p_win": 0.4049,
+   "opponent": "LEE",
+   "home": true
+  },
+  {
+   "id": 5,
+   "short_name": "BHA",
+   "fixture_factor": 1.0716,
+   "p_win": 0.463,
+   "opponent": "FUL",
+   "home": false
+  },
+  {
+   "id": 3,
+   "short_name": "BOU",
+   "fixture_factor": 0.9266,
+   "p_win": 0.2823,
+   "opponent": "TOT",
+   "home": false
+  },
+  {
+   "id": 4,
+   "short_name": "BRE",
+   "fixture_factor": 1.1275,
+   "p_win": 0.5327,
+   "opponent": "IPS",
+   "home": false
+  },
+  {
+   "id": 6,
+   "short_name": "CHE",
+   "fixture_factor": 1.1255,
+   "p_win": 0.5302,
+   "opponent": "COV",
+   "home": false
+  },
+  {
+   "id": 7,
+   "short_name": "COV",
+   "fixture_factor": 0.8862,
+   "p_win": 0.2319,
+   "opponent": "CHE",
+   "home": true
+  },
+  {
+   "id": 8,
+   "short_name": "CRY",
+   "fixture_factor": 0.8153,
+   "p_win": 0.1437,
+   "opponent": "ARS",
+   "home": true
+  },
+  {
+   "id": 9,
+   "short_name": "EVE",
+   "fixture_factor": 1.1044,
+   "p_win": 0.5039,
+   "opponent": "SUN",
+   "home": true
+  },
+  {
+   "id": 10,
+   "short_name": "FUL",
+   "fixture_factor": 0.9124,
+   "p_win": 0.2646,
+   "opponent": "BHA",
+   "home": true
+  },
+  {
+   "id": 11,
+   "short_name": "HUL",
+   "fixture_factor": 0.8482,
+   "p_win": 0.1846,
+   "opponent": "LIV",
+   "home": true
+  },
+  {
+   "id": 12,
+   "short_name": "IPS",
+   "fixture_factor": 0.8781,
+   "p_win": 0.222,
+   "opponent": "BRE",
+   "home": true
+  },
+  {
+   "id": 13,
+   "short_name": "LEE",
+   "fixture_factor": 0.9577,
+   "p_win": 0.3211,
+   "opponent": "AVL",
+   "home": false
+  },
+  {
+   "id": 14,
+   "short_name": "LIV",
+   "fixture_factor": 1.178,
+   "p_win": 0.5956,
+   "opponent": "HUL",
+   "home": false
+  },
+  {
+   "id": 15,
+   "short_name": "MCI",
+   "fixture_factor": 1.1039,
+   "p_win": 0.5033,
+   "opponent": "NEW",
+   "home": false
+  },
+  {
+   "id": 16,
+   "short_name": "MUN",
+   "fixture_factor": 1.0561,
+   "p_win": 0.4437,
+   "opponent": "NFO",
+   "home": true
+  },
+  {
+   "id": 17,
+   "short_name": "NEW",
+   "fixture_factor": 0.902,
+   "p_win": 0.2517,
+   "opponent": "MCI",
+   "home": true
+  },
+  {
+   "id": 18,
+   "short_name": "NFO",
+   "fixture_factor": 0.9266,
+   "p_win": 0.2823,
+   "opponent": "MUN",
+   "home": false
+  },
+  {
+   "id": 20,
+   "short_name": "SUN",
+   "fixture_factor": 0.8781,
+   "p_win": 0.2219,
+   "opponent": "EVE",
+   "home": false
+  },
+  {
+   "id": 19,
+   "short_name": "TOT",
+   "fixture_factor": 1.0561,
+   "p_win": 0.4437,
+   "opponent": "BOU",
+   "home": true
+  }
+ ],
+ "chips": {
+  "windows": [
+   {
+    "name": "wildcard",
+    "start_event": 2,
+    "stop_event": 19
+   },
+   {
+    "name": "wildcard",
+    "start_event": 20,
+    "stop_event": 38
+   },
+   {
+    "name": "freehit",
+    "start_event": 2,
+    "stop_event": 19
+   },
+   {
+    "name": "bboost",
+    "start_event": 1,
+    "stop_event": 19
+   },
+   {
+    "name": "3xc",
+    "start_event": 1,
+    "stop_event": 19
+   },
+   {
+    "name": "freehit",
+    "start_event": 20,
+    "stop_event": 38
+   },
+   {
+    "name": "bboost",
+    "start_event": 20,
+    "stop_event": 38
+   },
+   {
+    "name": "3xc",
+    "start_event": 20,
+    "stop_event": 38
+   }
+  ],
+  "field_wide_plays_gw": 15,
+  "field_wide_plays": [
+   {
+    "chip_name": "bboost",
+    "num_played": 228505
+   },
+   {
+    "chip_name": "freehit",
+    "num_played": 203952
+   },
+   {
+    "chip_name": "wildcard",
+    "num_played": 91642
+   },
+   {
+    "chip_name": "3xc",
+    "num_played": 100004
+   }
+  ]
+ },
+ "dgw_bgw": {
+  "next_gw": 17,
+  "double": [],
+  "blank": [],
+  "note": null
+ }
+}
